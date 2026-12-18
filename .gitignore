@@ -1,0 +1,17 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.vscode/
+.DS_Store
+.env
+.dvc/config.local
+*.cache
+data/**
+!data/**/
+!data/**/*.dvc
+!data/**/.gitkeep
+models/**
+!models/**/
+!models/**/*.dvc
+!models/**/.gitkeep
