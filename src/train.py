@@ -21,7 +21,7 @@ def main():
     X_test = test_df.drop(columns=["target"])
     y_test = test_df["target"]
 
-    model = LogisticRegression(max_iter=1000, random_state=RANDOM_STATE)
+    model = LogisticRegression(C=0.5, max_iter=1000, random_state=RANDOM_STATE)
     model.fit(X_train, y_train)
 
     y_pred = model.predict(X_test)
