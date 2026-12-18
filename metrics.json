@@ -1,0 +1,8 @@
+{
+  "train_samples": 396,
+  "test_samples": 99,
+  "accuracy": 1.0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "f1_score": 1.0
+}
