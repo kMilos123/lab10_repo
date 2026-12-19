@@ -1,6 +1,4 @@
 [core]
-    remote = azure_remote
-['remote "azure_remote"']
-    url = azure://dvc-storage
-    account_name = lab10dvckm2026
-    allow_anonymous_login = true
+    remote = azure_public
+['remote "azure_public"']
+    url = https://lab10dvckm2026.blob.core.windows.net/dvc-storage
